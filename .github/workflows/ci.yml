@@ -9,6 +9,7 @@ jobs:
         with: { python-version: "3.12" }
       - run: python -I tests/structure_test.py
       - run: python -I tests/provenance_test.py
+      - run: python -I tests/renyi_cases_test.py
       - uses: actions/setup-node@v7
         with: { node-version: "22" }
       - run: node tests/review.test.mjs

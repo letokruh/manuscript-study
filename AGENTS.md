@@ -17,6 +17,7 @@ The build needs `abc2midi` and `fluidsynth` (README, How it works).
 ```bash
 python3 -I tests/structure_test.py
 python3 -I tests/provenance_test.py
+python3 -I tests/renyi_cases_test.py
 node tests/review.test.mjs
 node concierge/tests/intake.test.mjs
 node concierge/tests/discoverability.test.mjs
